@@ -1,0 +1,2250 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffd9a0">
+  <meta name="description" content="Shiam-এর Fahad-এর জন্য একটি ছোট, ব্যক্তিগত digital friendship letter.">
+  <title>One More Chapter — A Letter for Fahad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #111318;
+      --bg-soft: #171b22;
+      --panel: #1d2129;
+      --cream: #f4eedf;
+      --muted: #aaa9a5;
+      --muted-2: #777a82;
+      --gold: #d5ad63;
+      --gold-soft: #efcf8c;
+      --blue: #7597af;
+      --line: rgba(244, 238, 223, .14);
+      --radius: 18px;
+      --font-bn: "Hind Siliguri", "Noto Sans Bengali", "Kalpurush", "Segoe UI", sans-serif;
+      --font-en: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --font-display: "Oswald", "Arial Narrow", "Segoe UI", sans-serif;
+      --hero-navy: #0a2647;
+      --hero-navy-soft: #12365e;
+      --sun: #ffb703;
+      --sun-deep: #ff9505;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+    }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--cream);
+      font-family: var(--font-bn);
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 20% 14%, rgba(117, 151, 175, .09), transparent 32%),
+        radial-gradient(circle at 82% 70%, rgba(213, 173, 99, .055), transparent 36%);
+    }
+
+    button,
+    a {
+      font: inherit;
+    }
+
+    button {
+      color: inherit;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--gold-soft);
+      outline-offset: 4px;
+    }
+
+    .skip-link {
+      position: fixed;
+      top: 12px;
+      left: 12px;
+      z-index: 1000;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--cream);
+      color: var(--bg);
+      transform: translateY(-150%);
+      transition: transform .2s ease;
+    }
+
+    .skip-link:focus {
+      transform: translateY(0);
+    }
+
+    .loader {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      transition: opacity .55s ease, visibility .55s ease;
+    }
+
+    .loader.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+
+    .loader-mark {
+      display: grid;
+      place-items: center;
+      width: 54px;
+      height: 54px;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      color: var(--gold);
+      font-family: var(--font-en);
+      font-size: 1.15rem;
+      letter-spacing: .08em;
+      animation: loader-pulse 1.2s ease-in-out 2;
+    }
+
+    @keyframes loader-pulse {
+      50% { opacity: .45; transform: scale(.94); }
+    }
+
+    .chapter {
+      position: relative;
+      min-height: 100svh;
+      display: grid;
+      align-items: center;
+      padding: 96px 20px;
+      overflow: clip;
+    }
+
+    .chapter::after {
+      content: "";
+      position: absolute;
+      right: 8%;
+      bottom: 0;
+      left: 8%;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--line), transparent);
+    }
+
+    .chapter-inner {
+      width: min(100%, 980px);
+      margin-inline: auto;
+    }
+
+    .chapter-narrow {
+      width: min(100%, 760px);
+    }
+
+    #almost-two-years {
+      background: #171b22;
+    }
+
+    #backbencher-days {
+      background: #1d2129;
+    }
+
+    #when-things-changed {
+      background: #252b34;
+    }
+
+    #what-i-feel {
+      background: #303842;
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      color: var(--gold);
+      font-family: var(--font-en);
+      font-size: .76rem;
+      font-weight: 650;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1,
+    h2,
+    h3 {
+      line-height: 1.25;
+      text-wrap: balance;
+    }
+
+    h1 {
+      margin-bottom: 22px;
+      font-family: var(--font-en);
+      font-size: clamp(3.1rem, 13vw, 7.6rem);
+      font-weight: 430;
+      letter-spacing: -.055em;
+    }
+
+    h2 {
+      margin-bottom: 24px;
+      font-size: clamp(2rem, 8.5vw, 4.2rem);
+      font-weight: 520;
+      letter-spacing: -.025em;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      font-size: 1.12rem;
+      font-weight: 620;
+    }
+
+    .lead {
+      max-width: 690px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: clamp(1.04rem, 4.4vw, 1.28rem);
+    }
+
+    .prose {
+      max-width: 710px;
+      color: #d1cec5;
+      font-size: clamp(1.02rem, 4.2vw, 1.18rem);
+    }
+
+    .prose p {
+      margin-bottom: 1.15em;
+    }
+
+    .prose p:last-child {
+      margin-bottom: 0;
+    }
+
+    .accent {
+      color: var(--gold-soft);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity .75s ease, transform .75s ease;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .primary-button,
+    .secondary-button,
+    .text-button {
+      border: 0;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .primary-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 54px;
+      margin-top: 34px;
+      padding: 14px 24px;
+      border: 1px solid rgba(213, 173, 99, .5);
+      border-radius: 999px;
+      background: var(--gold);
+      color: #17140e;
+      font-weight: 720;
+      transition: background .25s ease, transform .25s ease, box-shadow .25s ease;
+    }
+
+    .primary-button:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 34px rgba(213, 173, 99, .13);
+    }
+
+    .primary-button:active {
+      transform: translateY(0);
+    }
+
+    .secondary-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 20px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--cream);
+      transition: border-color .25s ease, background .25s ease;
+    }
+
+    .secondary-button:hover {
+      border-color: rgba(213, 173, 99, .55);
+      background: rgba(213, 173, 99, .06);
+    }
+
+    .text-button {
+      padding: 8px 2px;
+      background: transparent;
+      color: var(--muted);
+      text-decoration: underline;
+      text-decoration-color: rgba(170, 169, 165, .45);
+      text-underline-offset: 5px;
+    }
+
+    .opening {
+      --px-far: 0px;
+      --py-far: 0px;
+      --px-mid: 0px;
+      --py-mid: 0px;
+      --px-near: 0px;
+      --py-near: 0px;
+      min-height: 100svh;
+      align-items: center;
+      padding: 0;
+      isolation: isolate;
+      background: #b97055;
+    }
+
+    .opening::after {
+      display: none;
+    }
+
+    .opening::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(13, 17, 24, .82) 0%, rgba(13, 17, 24, .34) 30%, transparent 50%),
+        linear-gradient(90deg, rgba(13, 17, 24, .76) 0%, rgba(13, 17, 24, .22) 55%, transparent 75%);
+    }
+
+    .opening-grid {
+      position: relative;
+      z-index: 3;
+      width: min(100%, 1450px);
+      min-height: 100svh;
+      margin: 0 auto;
+      padding: clamp(54px, 8vh, 92px) clamp(20px, 6vw, 92px);
+      display: grid;
+      align-items: start;
+    }
+
+    .opening-copy {
+      position: relative;
+      z-index: 5;
+      width: min(100%, 670px);
+      padding-top: clamp(12px, 6vh, 58px);
+    }
+
+    .opening .eyebrow {
+      margin-bottom: 18px;
+      color: #f7dc9b;
+      font-size: .68rem;
+      letter-spacing: .2em;
+    }
+
+    .opening h1 {
+      max-width: 690px;
+      margin-bottom: 20px;
+      font-size: clamp(3.15rem, 8.4vw, 8.5rem);
+      font-weight: 390;
+      line-height: .9;
+      letter-spacing: -.07em;
+      text-shadow: 0 10px 42px rgba(13, 17, 24, .28);
+    }
+
+    .title-word {
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    .title-word + .title-word {
+      margin-left: .18em;
+    }
+
+    .title-word:last-child {
+      display: block;
+      margin-left: 0;
+    }
+
+    .hero-letter {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(28px) rotate(2deg);
+      transform-origin: 50% 100%;
+      transition:
+        opacity .7s ease,
+        transform .85s cubic-bezier(.16, 1, .3, 1);
+      transition-delay: calc(var(--letter-index) * 35ms);
+    }
+
+    .opening-copy.is-visible .hero-letter {
+      opacity: 1;
+      transform: translateY(0) rotate(0);
+    }
+
+    .opening-subtitle {
+      max-width: 590px;
+      margin-bottom: 14px;
+      color: #fff7e8;
+      font-size: clamp(1.06rem, 2.25vw, 1.55rem);
+      font-weight: 510;
+      line-height: 1.55;
+      text-wrap: balance;
+    }
+
+    .opening-note {
+      margin: 0;
+      color: rgba(244, 238, 223, .76);
+      font-size: clamp(.94rem, 1.6vw, 1.08rem);
+    }
+
+    .opening .primary-button {
+      position: relative;
+      overflow: hidden;
+      margin-top: 28px;
+      padding-inline: 28px;
+      border-color: rgba(255, 225, 166, .55);
+      background: #e4b75f;
+      box-shadow: 0 14px 40px rgba(70, 35, 20, .22);
+    }
+
+    .opening .primary-button::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 20%, rgba(255, 255, 255, .28) 48%, transparent 76%);
+      transform: translateX(-120%);
+      transition: transform .65s ease;
+    }
+
+    .opening .primary-button:hover::before {
+      transform: translateX(120%);
+    }
+
+    /*
+    From Uiverse.io by SmookyDev - https://uiverse.io/SmookyDev/sharp-stingray-58
+    MIT License, Copyright (c) SmookyDev (SMOOKY DEV)
+    */
+    .one-more-chapter-hero-cta {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: max-content;
+      min-width: 188px;
+      min-height: 54px;
+      margin-top: 28px;
+      padding: 0 28px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 225, 166, .55);
+      border-radius: 999px;
+      background: #e4b75f;
+      color: #3d2818;
+      -webkit-box-reflect: below 2px linear-gradient(to bottom, transparent 55%, rgba(255, 240, 184, .12));
+      cursor: pointer;
+      font-family: var(--font-bn);
+      font-size: 1rem;
+      font-weight: 720;
+      letter-spacing: normal;
+      line-height: 1;
+      isolation: isolate;
+      box-shadow: 0 14px 40px rgba(70, 35, 20, .22);
+      transition:
+        transform .28s ease,
+        box-shadow .28s ease,
+        filter .28s ease,
+        border-color .28s ease;
+    }
+
+    .one-more-chapter-hero-cta::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 22%, rgba(255, 248, 220, .38) 48%, transparent 74%);
+      transform: translateX(-125%);
+      transition: transform .7s ease;
+    }
+
+    .one-more-chapter-hero-cta:hover::before,
+    .one-more-chapter-hero-cta:focus-visible::before {
+      transform: translateX(125%);
+    }
+
+    .one-more-chapter-hero-cta:hover,
+    .one-more-chapter-hero-cta:focus-visible {
+      transform: translateY(-2px);
+      border-color: rgba(255, 239, 196, .72);
+      filter: saturate(1.08);
+      box-shadow: 0 18px 46px rgba(70, 35, 20, .28);
+    }
+
+    .one-more-chapter-hero-cta:active {
+      transform: translateY(0) scale(.985);
+      filter: saturate(1.14);
+      box-shadow: 0 10px 28px rgba(70, 35, 20, .24);
+    }
+
+    .one-more-chapter-hero-cta:focus-visible {
+      outline: 3px solid #f8dda2;
+      outline-offset: 4px;
+    }
+
+    .one-more-chapter-hero-cta__wave {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .one-more-chapter-hero-cta__wave--back {
+      z-index: 0;
+      opacity: .45;
+      transform: translateX(-11%) scaleX(1.18) rotate(180deg);
+      animation: omc-hero-wave-back 6s linear infinite;
+    }
+
+    .one-more-chapter-hero-cta__wave--front {
+      opacity: .76;
+      transform: translateX(0);
+      animation: omc-hero-wave-front 4.8s linear infinite;
+    }
+
+    .one-more-chapter-hero-cta__text {
+      position: relative;
+      z-index: 5;
+      display: grid;
+      place-items: center;
+      min-width: 100%;
+      min-height: 1.35em;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .one-more-chapter-hero-cta__text-default,
+    .one-more-chapter-hero-cta__text-hover {
+      grid-area: 1 / 1;
+      white-space: nowrap;
+      transition:
+        opacity .32s ease,
+        transform .42s cubic-bezier(.16, 1, .3, 1);
+    }
+
+    .one-more-chapter-hero-cta__text-hover {
+      opacity: 0;
+      transform: translateY(150%);
+    }
+
+    .one-more-chapter-hero-cta:hover .one-more-chapter-hero-cta__text-default,
+    .one-more-chapter-hero-cta:focus-visible .one-more-chapter-hero-cta__text-default,
+    .one-more-chapter-hero-cta:active .one-more-chapter-hero-cta__text-default {
+      opacity: 0;
+      transform: translateY(-150%);
+    }
+
+    .one-more-chapter-hero-cta:hover .one-more-chapter-hero-cta__text-hover,
+    .one-more-chapter-hero-cta:focus-visible .one-more-chapter-hero-cta__text-hover,
+    .one-more-chapter-hero-cta:active .one-more-chapter-hero-cta__text-hover {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes omc-hero-wave-back {
+      from { transform: translateX(-11%) translateY(1px) scaleX(1.18) rotate(180deg); }
+      50% { transform: translateX(4%) translateY(-1px) scaleX(1.18) rotate(180deg); }
+      to { transform: translateX(-11%) translateY(1px) scaleX(1.18) rotate(180deg); }
+    }
+
+    @keyframes omc-hero-wave-front {
+      from { transform: translateX(0) translateY(-1px); }
+      50% { transform: translateX(-8%) translateY(1px); }
+      to { transform: translateX(0) translateY(-1px); }
+    }
+
+    .sunset-world {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .sunset-world svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero-layer-far {
+      transform: translate(var(--px-far), var(--py-far));
+      transition: transform .8s cubic-bezier(.2, .8, .2, 1);
+    }
+
+    .hero-layer-mid {
+      transform: translate(var(--px-mid), var(--py-mid));
+      transition: transform .7s cubic-bezier(.2, .8, .2, 1);
+    }
+
+    .hero-layer-near {
+      transform: translate(var(--px-near), var(--py-near));
+      transition: transform .6s cubic-bezier(.2, .8, .2, 1);
+    }
+
+    .sun-float {
+      animation: sun-float 7s ease-in-out infinite;
+      transform-origin: 1030px 252px;
+    }
+
+    .sun-glow {
+      animation: sun-glow 5.5s ease-in-out infinite;
+      transform-origin: 1030px 252px;
+    }
+
+    .cloud-track-left {
+      animation: cloud-left 42s linear infinite;
+    }
+
+    .cloud-track-right {
+      animation: cloud-right 56s linear infinite;
+    }
+
+    .cloud-track-left.slow {
+      animation-duration: 68s;
+    }
+
+    .cloud-track-right.slow {
+      animation-duration: 74s;
+    }
+
+    .tree-sway {
+      animation: tree-sway 5.8s ease-in-out infinite;
+      transform-box: view-box;
+      transform-origin: 170px 730px;
+    }
+
+    .tree-sway.right {
+      animation-duration: 6.8s;
+      animation-delay: -2.2s;
+      transform-origin: 1435px 735px;
+    }
+
+    .leaf-sway {
+      animation: leaf-sway 3.2s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+    }
+
+    .leaf-sway.alt {
+      animation-duration: 4.1s;
+      animation-delay: -1.4s;
+    }
+
+    .grass-blade {
+      animation: grass-sway 2.8s ease-in-out infinite;
+      transform-box: fill-box;
+      transform-origin: 50% 100%;
+    }
+
+    .grass-blade:nth-child(2n) {
+      animation-duration: 3.6s;
+      animation-delay: -.8s;
+    }
+
+    .grass-blade:nth-child(3n) {
+      animation-duration: 4.4s;
+      animation-delay: -1.7s;
+    }
+
+    @keyframes sun-float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes sun-glow {
+      0%, 100% { opacity: .38; transform: scale(.96); }
+      50% { opacity: .58; transform: scale(1.06); }
+    }
+
+    @keyframes cloud-left {
+      from { transform: translateX(-1200px); }
+      to { transform: translateX(0); }
+    }
+
+    @keyframes cloud-right {
+      from { transform: translateX(0); }
+      to { transform: translateX(-1200px); }
+    }
+
+    @keyframes tree-sway {
+      0%, 100% { transform: rotate(-.7deg); }
+      50% { transform: rotate(1.2deg); }
+    }
+
+    @keyframes leaf-sway {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(3deg); }
+    }
+
+    @keyframes grass-sway {
+      0%, 100% { transform: rotate(-2deg); }
+      50% { transform: rotate(5deg); }
+    }
+
+    .change-layout {
+      display: grid;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .friendship-illustration {
+      display: block;
+      width: min(100%, 560px);
+      height: auto;
+      margin-inline: auto;
+      object-fit: contain;
+    }
+
+    .quiet-panel {
+      border-left: 2px solid rgba(213, 173, 99, .45);
+      padding: 8px 0 8px 22px;
+    }
+
+    .apology {
+      background:
+        linear-gradient(90deg, rgba(213, 173, 99, .035), transparent 55%),
+        #63666d;
+    }
+
+    .apology h2 {
+      max-width: 780px;
+    }
+
+    .chapter-transition {
+      text-align: center;
+      background: linear-gradient(180deg, #979087 0%, #d9cbb6 100%);
+      color: #18243a;
+    }
+
+    .chapter-transition .eyebrow {
+      color: #6d5025;
+    }
+
+    .chapter-transition h2,
+    .chapter-transition .prose {
+      color: #18243a;
+    }
+
+    .chapter-transition .accent {
+      color: #704f1d;
+    }
+
+    .chapter-transition::after {
+      background: linear-gradient(90deg, transparent, rgba(24, 36, 58, .18), transparent);
+    }
+
+    .chapter-transition .prose {
+      margin-inline: auto;
+    }
+
+    /*
+    From Uiverse.io by andrew-demchenk0 - https://uiverse.io/andrew-demchenk0/orange-monkey-2
+    MIT License, Copyright (c) andrew-demchenk0 (A)
+    */
+    .omc-pyramid-loader {
+      position: relative;
+      width: 112px;
+      height: 92px;
+      margin: 0 auto 42px;
+      display: block;
+      transform-style: preserve-3d;
+      transform: rotateX(-20deg);
+    }
+
+    .omc-pyramid-loader__wrapper {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      transform-style: preserve-3d;
+      animation: omc-pyramid-spin 4s linear infinite;
+    }
+
+    @keyframes omc-pyramid-spin {
+      100% {
+        transform: rotateY(360deg);
+      }
+    }
+
+    .omc-pyramid-loader__side {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 58px;
+      height: 58px;
+      margin: auto;
+      transform-origin: center top;
+      clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    }
+
+    .omc-pyramid-loader__side--1 {
+      transform: rotateZ(-30deg) rotateY(90deg);
+      background: conic-gradient(#2bdeac, #f028fd, #d8cce6, #2f2585);
+    }
+
+    .omc-pyramid-loader__side--2 {
+      transform: rotateZ(30deg) rotateY(90deg);
+      background: conic-gradient(#2f2585, #d8cce6, #f028fd, #2bdeac);
+    }
+
+    .omc-pyramid-loader__side--3 {
+      transform: rotateX(30deg);
+      background: conic-gradient(#2f2585, #d8cce6, #f028fd, #2bdeac);
+    }
+
+    .omc-pyramid-loader__side--4 {
+      transform: rotateX(-30deg);
+      background: conic-gradient(#2bdeac, #f028fd, #d8cce6, #2f2585);
+    }
+
+    .omc-pyramid-loader__shadow {
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      width: 50px;
+      height: 50px;
+      margin: auto;
+      background: #8b5ad5;
+      transform: rotateX(90deg) translateZ(-34px);
+      filter: blur(10px);
+    }
+
+    .decision {
+      --decision-ink: #18243a;
+      --decision-muted: #747b86;
+      --decision-paper: #fffdf8;
+      --decision-accent: #e6b95f;
+      --decision-border: #e8e0d2;
+      position: relative;
+      min-height: 100svh;
+      background: #f7f3ea;
+      color: var(--decision-ink);
+      overflow: clip;
+    }
+
+    .decision .chapter-inner {
+      position: relative;
+      z-index: 2;
+      width: min(100%, 1120px);
+    }
+
+    .decision-header {
+      max-width: 760px;
+      margin-bottom: 42px;
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .decision-header h2 {
+      margin-bottom: 12px;
+      color: var(--decision-ink);
+    }
+
+    .decision-subtitle {
+      margin: 0;
+      color: #8a6428;
+      font-size: clamp(1.1rem, 4.5vw, 1.45rem);
+    }
+
+    .decision-support {
+      max-width: 650px;
+      margin: 18px auto 0;
+      color: var(--decision-muted);
+    }
+
+    .decision .eyebrow {
+      color: #a77a2e;
+    }
+
+    .decision-options {
+      display: grid;
+      gap: 18px;
+    }
+
+    .decision-card-shell {
+      position: relative;
+      display: grid;
+      min-height: 150px;
+    }
+
+    .decision-option {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      width: 100%;
+      min-height: 150px;
+      padding: 28px 58px 78px 28px;
+      border: 1px solid var(--decision-border);
+      border-radius: var(--radius);
+      background: var(--decision-paper);
+      color: var(--decision-ink);
+      cursor: pointer;
+      text-align: left;
+      overflow: hidden;
+      isolation: isolate;
+      box-shadow: 0 12px 34px rgba(72, 57, 36, .07);
+      transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+    }
+
+    .decision-select {
+      position: absolute;
+      right: 18px;
+      bottom: 18px;
+      z-index: 5;
+      min-width: 82px;
+      min-height: 38px;
+      padding: 8px 14px;
+      border: 1px solid rgba(230, 185, 95, .72);
+      border-radius: 999px;
+      background: #18243a;
+      color: #fffdf8;
+      cursor: pointer;
+      font-family: var(--font-en);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-decoration: none;
+      transition: background .25s ease, color .25s ease, transform .25s ease;
+    }
+
+    .decision-select:hover,
+    .decision-select:focus-visible {
+      background: #e6b95f;
+      color: #18243a;
+      transform: translateY(-1px);
+    }
+
+    .decision-select[aria-disabled="true"] {
+      cursor: wait;
+      opacity: .72;
+      transform: none;
+    }
+
+    .decision-option:hover {
+      border-color: rgba(230, 185, 95, .72);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 38px rgba(72, 57, 36, .11);
+    }
+
+    .decision-option.is-selected {
+      border-color: var(--decision-accent);
+      background: #fff8e7;
+    }
+
+    /*
+    From Uiverse.io by eslam-hany - https://uiverse.io/eslam-hany/nasty-zebra-54
+    MIT License, Copyright (c) eslam-hany (Eslam Hany)
+    */
+    .uiverse-choice-card {
+      background: var(--decision-paper);
+      color: var(--decision-ink);
+    }
+
+    .uiverse-choice-card::before,
+    .uiverse-choice-card::after {
+      position: absolute;
+      content: "";
+      width: 20%;
+      height: 20%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 25px;
+      font-weight: bold;
+      background-color: var(--decision-accent);
+      transition: all 0.5s;
+      pointer-events: none;
+    }
+
+    .uiverse-choice-card::before {
+      top: 0;
+      right: 0;
+      z-index: 1;
+      border-radius: 0 15px 0 100%;
+    }
+
+    .uiverse-choice-card::after {
+      top: auto;
+      right: auto;
+      bottom: 0;
+      left: 0;
+      z-index: 2;
+      border-radius: 0 100% 0 15px;
+    }
+
+    .uiverse-choice-card:hover,
+    .uiverse-choice-card:focus-visible,
+    .uiverse-choice-card:active {
+      background: var(--decision-paper);
+      transform: translateY(-2px);
+    }
+
+    .uiverse-choice-card:hover::before,
+    .uiverse-choice-card:hover::after,
+    .uiverse-choice-card:focus-visible::before,
+    .uiverse-choice-card:focus-visible::after,
+    .uiverse-choice-card:active::before,
+    .uiverse-choice-card:active::after {
+      width: 100%;
+      height: 100%;
+      border-radius: 15px;
+      transition: all 0.5s;
+    }
+
+    .uiverse-choice-card > span {
+      position: relative;
+      z-index: 3;
+    }
+
+    .option-title {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--decision-ink);
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    .option-description {
+      display: block;
+      color: var(--decision-muted);
+      font-size: .94rem;
+      line-height: 1.55;
+    }
+
+    .decision-local-note {
+      margin: 20px 0 0;
+      color: var(--decision-muted);
+      font-size: .82rem;
+    }
+
+    .decision-card-reveal {
+      opacity: 0;
+      transform: translateY(28px) scale(.985);
+    }
+
+    .decision-card-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      animation: decision-card-in .65s cubic-bezier(.16, 1, .3, 1) backwards;
+      animation-delay: var(--card-delay, 0ms);
+    }
+
+    @keyframes decision-card-in {
+      from {
+        opacity: 0;
+        transform: translateY(28px) scale(.985);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .decision .confirmation {
+      display: none;
+      max-width: 760px;
+      margin-top: 48px;
+      padding: 28px;
+      border: 1px solid var(--decision-border);
+      border-radius: var(--radius);
+      background: var(--decision-paper);
+      color: var(--decision-ink);
+      box-shadow: 0 18px 48px rgba(72, 57, 36, .09);
+    }
+
+    .decision .confirmation.is-visible {
+      display: block;
+      animation: confirmation-in .45s ease both;
+    }
+
+    @keyframes confirmation-in {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .decision .confirmation h3 {
+      margin-bottom: 16px;
+      color: #8a6428;
+      font-size: clamp(1.65rem, 7vw, 2.45rem);
+    }
+
+    .decision .confirmation p {
+      margin-bottom: 22px;
+      color: var(--decision-muted);
+    }
+
+    .decision .whatsapp-hint {
+      margin: -8px 0 18px;
+      color: #6d5025;
+      font-size: .88rem;
+      line-height: 1.55;
+    }
+
+    .decision .whatsapp-fallback {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 9px 16px;
+      border: 1px solid var(--decision-border);
+      border-radius: 999px;
+      background: #fff8e7;
+      color: #18243a;
+      font-family: var(--font-en);
+      font-size: .82rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .decision .whatsapp-fallback[hidden] {
+      display: none !important;
+    }
+
+    .decision .whatsapp-fallback:hover,
+    .decision .whatsapp-fallback:focus-visible {
+      border-color: rgba(230, 185, 95, .72);
+      background: #f7e8c5;
+    }
+
+    .decision .confirmation-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .decision .secondary-button {
+      border-color: var(--decision-border);
+      background: var(--decision-paper);
+      color: var(--decision-ink);
+    }
+
+    .decision .secondary-button:hover {
+      border-color: rgba(230, 185, 95, .72);
+      background: #fff8e7;
+    }
+
+    .decision .text-button {
+      color: var(--decision-muted);
+    }
+
+    /*
+    From Uiverse.io by Knights-kalpesh - https://uiverse.io/Knights-kalpesh/serious-cow-81
+    MIT License, Copyright (c) Yaya12085 (Yaya Mohamed), Knights-kalpesh (Kalpesh Koli)
+    */
+    .omc-invite {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 70;
+      width: 58px;
+      height: 46px;
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+      transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+    }
+
+    .omc-invite.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(10px);
+    }
+
+    .omc-invite__trigger {
+      position: relative;
+      width: 58px;
+      height: 46px;
+      padding: 0;
+      overflow: visible;
+      border: 1px solid rgba(239, 207, 140, .72);
+      border-radius: 7px;
+      background: linear-gradient(145deg, #f4eedf, #dfc98f);
+      color: #18243a;
+      cursor: pointer;
+      box-shadow: 0 12px 28px rgba(7, 10, 16, .28);
+      transition: transform .28s ease, box-shadow .28s ease, border-radius .28s ease;
+    }
+
+    .omc-invite__trigger::before {
+      content: "";
+      position: absolute;
+      top: -42%;
+      left: 0;
+      width: 100%;
+      height: 42%;
+      clip-path: polygon(50% 0, 0 100%, 100% 100%);
+      border-radius: 5px;
+      background: linear-gradient(145deg, #f8f1df, #d8bd79);
+      transform-origin: 50% 100%;
+      transform: perspective(700px) rotateX(-150deg) translateY(-112%);
+      transition: transform .3s ease, background .3s ease;
+    }
+
+    .omc-invite:hover .omc-invite__trigger,
+    .omc-invite:focus-within .omc-invite__trigger,
+    .omc-invite.is-open .omc-invite__trigger {
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+      transform: translateY(-2px);
+      box-shadow: 0 16px 34px rgba(7, 10, 16, .34);
+    }
+
+    .omc-invite:hover .omc-invite__trigger::before,
+    .omc-invite:focus-within .omc-invite__trigger::before,
+    .omc-invite.is-open .omc-invite__trigger::before {
+      background: #f4eedf;
+      transform: perspective(700px) rotateX(0) translateY(0);
+    }
+
+    .omc-invite__trigger svg {
+      position: relative;
+      z-index: 2;
+      width: 27px;
+      height: 20px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .omc-invite__popover {
+      position: absolute;
+      right: 0;
+      bottom: calc(100% + 14px);
+      width: min(340px, calc(100vw - 32px));
+      max-height: calc(100vh - 120px);
+      overflow-y: auto;
+      padding: 22px 46px 22px 22px;
+      border: 1px solid rgba(239, 207, 140, .42);
+      border-radius: 14px;
+      background:
+        linear-gradient(rgba(244, 238, 223, .035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(244, 238, 223, .035) 1px, transparent 1px),
+        #18243a;
+      background-size: 24px 24px;
+      color: #f4eedf;
+      box-shadow: 0 18px 48px rgba(7, 10, 16, .38);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(8px) scale(.98);
+      transform-origin: right bottom;
+      transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+    }
+
+    .omc-invite:hover .omc-invite__popover,
+    .omc-invite:focus-within .omc-invite__popover,
+    .omc-invite.is-open .omc-invite__popover {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0) scale(1);
+    }
+
+    .omc-invite.is-dismissed:hover .omc-invite__popover,
+    .omc-invite.is-dismissed:focus-within .omc-invite__popover {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(8px) scale(.98);
+    }
+
+    .omc-invite__message {
+      margin: 0;
+      font-family: var(--font-bn);
+      font-size: .95rem;
+      line-height: 1.75;
+      text-align: left;
+      text-wrap: pretty;
+    }
+
+    .omc-invite__close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      display: grid;
+      place-items: center;
+      width: 30px;
+      height: 30px;
+      padding: 0;
+      border: 1px solid rgba(239, 207, 140, .42);
+      border-radius: 50%;
+      background: transparent;
+      color: #efcf8c;
+      cursor: pointer;
+      font-family: var(--font-en);
+      font-size: 1.1rem;
+      line-height: 1;
+    }
+
+    .omc-invite__close:hover,
+    .omc-invite__close:focus-visible {
+      background: rgba(239, 207, 140, .12);
+    }
+
+    .footer {
+      position: relative;
+      min-height: 240px;
+      padding: 42px 20px 112px;
+      overflow: hidden;
+      background: #111318;
+      color: rgba(244, 238, 223, .72);
+      font-family: var(--font-en);
+      font-size: .72rem;
+      letter-spacing: .08em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .footer__content {
+      position: relative;
+      z-index: 5;
+      margin: 0 auto;
+    }
+
+    .footer__waves {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 150px;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .footer__wave {
+      position: absolute;
+      left: 0;
+      width: 200%;
+      height: 100%;
+      overflow: visible;
+      will-change: transform;
+    }
+
+    .footer__wave--back {
+      bottom: -12px;
+      opacity: .44;
+      animation: footer-wave-forward 26s linear infinite;
+    }
+
+    .footer__wave--middle {
+      bottom: -5px;
+      opacity: .68;
+      animation: footer-wave-backward 21s linear infinite;
+    }
+
+    .footer__wave--front {
+      bottom: -2px;
+      opacity: .96;
+      animation: footer-wave-forward 17s linear infinite;
+    }
+
+    @keyframes footer-wave-forward {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    @keyframes footer-wave-backward {
+      from { transform: translateX(-50%); }
+      to { transform: translateX(0); }
+    }
+
+    .noscript {
+      margin: 0;
+      padding: 14px 20px;
+      background: #4a3520;
+      color: #fff7e8;
+      text-align: center;
+    }
+
+    @media (min-width: 720px) {
+      .chapter {
+        padding: 120px 38px;
+      }
+
+      .opening {
+        padding: 0;
+      }
+
+      .opening-grid {
+        padding-inline: clamp(38px, 7vw, 92px);
+      }
+
+      .opening-copy {
+        width: min(62%, 690px);
+        padding-top: clamp(46px, 9vh, 92px);
+      }
+
+      .change-layout {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .decision-options {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .decision-option {
+        min-height: 220px;
+        padding: 34px 64px 88px 34px;
+      }
+
+      .decision-card-shell {
+        min-height: 220px;
+      }
+
+      .confirmation {
+        padding: 42px;
+      }
+    }
+
+    @media (min-width: 1100px) {
+      .opening {
+        align-items: center;
+      }
+
+      .opening-grid {
+        align-items: center;
+      }
+
+      .opening-copy {
+        padding-top: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+      .decision-card-reveal {
+        opacity: 1;
+        transform: none;
+      }
+
+      .hero-letter {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">চলুন মূল অংশে যাই</a>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">OMC</div>
+  </div>
+
+  <noscript>
+    <p class="noscript">এই letter-এর interactive অংশগুলো দেখতে JavaScript চালু করতে হবে।</p>
+  </noscript>
+
+  <main id="main-content">
+    <section class="chapter opening" id="opening" aria-labelledby="opening-title">
+      <div class="sunset-world" id="sunset-world" aria-hidden="true">
+        <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Two friends sitting together on a hill at sunset">
+          <defs>
+            <linearGradient id="sunset-sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#26334b"/>
+              <stop offset=".38" stop-color="#6f5a67"/>
+              <stop offset=".68" stop-color="#d17d60"/>
+              <stop offset="1" stop-color="#efb978"/>
+            </linearGradient>
+            <radialGradient id="sunset-haze" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#ffd88a" stop-opacity=".8"/>
+              <stop offset=".45" stop-color="#e68761" stop-opacity=".24"/>
+              <stop offset="1" stop-color="#9d5f63" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="sun-core" cx=".45" cy=".42" r=".58">
+              <stop offset="0" stop-color="#fff4bd"/>
+              <stop offset=".42" stop-color="#ffd06e"/>
+              <stop offset="1" stop-color="#f4a84f"/>
+            </radialGradient>
+            <linearGradient id="hill-mid" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3c3e51"/>
+              <stop offset="1" stop-color="#222738"/>
+            </linearGradient>
+            <linearGradient id="hill-near" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#252936"/>
+              <stop offset="1" stop-color="#101724"/>
+            </linearGradient>
+            <filter id="sun-soft-glow" x="-80%" y="-80%" width="260%" height="260%">
+              <feGaussianBlur stdDeviation="18"/>
+            </filter>
+            <filter id="soft-blur" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="8"/>
+            </filter>
+          </defs>
+
+          <rect width="1600" height="900" fill="url(#sunset-sky)"/>
+          <ellipse cx="1030" cy="300" rx="420" ry="315" fill="url(#sunset-haze)" opacity=".78"/>
+
+          <g class="hero-layer-far">
+            <g class="cloud-track-left slow">
+              <g transform="translate(60 185)">
+                <path d="M0 32 C18 5 50 4 68 27 C83 5 119 7 130 34 C149 29 168 40 171 58 L-17 58 C-15 45 -8 36 0 32Z" fill="#f8c79f" opacity=".24"/>
+              </g>
+              <g transform="translate(1260 185)">
+                <path d="M0 32 C18 5 50 4 68 27 C83 5 119 7 130 34 C149 29 168 40 171 58 L-17 58 C-15 45 -8 36 0 32Z" fill="#f8c79f" opacity=".24"/>
+              </g>
+            </g>
+
+            <g class="cloud-track-right slow">
+              <g transform="translate(270 340)">
+                <path d="M0 31 C16 9 44 8 60 28 C76 4 110 7 121 31 C139 26 158 38 160 55 L-14 55 C-12 43 -7 35 0 31Z" fill="#f9d9b9" opacity=".18"/>
+              </g>
+              <g transform="translate(1470 340)">
+                <path d="M0 31 C16 9 44 8 60 28 C76 4 110 7 121 31 C139 26 158 38 160 55 L-14 55 C-12 43 -7 35 0 31Z" fill="#f9d9b9" opacity=".18"/>
+              </g>
+            </g>
+
+            <g class="cloud-track-left">
+              <g transform="translate(510 115)">
+                <path d="M0 24 C13 6 34 5 47 21 C60 2 84 4 93 24 C107 20 122 29 124 42 L-11 42 C-9 33 -5 27 0 24Z" fill="#f9d4b2" opacity=".16"/>
+              </g>
+              <g transform="translate(1710 115)">
+                <path d="M0 24 C13 6 34 5 47 21 C60 2 84 4 93 24 C107 20 122 29 124 42 L-11 42 C-9 33 -5 27 0 24Z" fill="#f9d4b2" opacity=".16"/>
+              </g>
+            </g>
+
+            <g class="cloud-track-right">
+              <g transform="translate(820 225)">
+                <path d="M0 27 C16 7 42 7 58 25 C74 3 106 5 117 28 C134 23 151 34 154 50 L-13 50 C-11 39 -6 31 0 27Z" fill="#f8d6b6" opacity=".21"/>
+              </g>
+              <g transform="translate(2020 225)">
+                <path d="M0 27 C16 7 42 7 58 25 C74 3 106 5 117 28 C134 23 151 34 154 50 L-13 50 C-11 39 -6 31 0 27Z" fill="#f8d6b6" opacity=".21"/>
+              </g>
+            </g>
+          </g>
+
+          <g class="hero-layer-far">
+            <g class="sun-glow" filter="url(#sun-soft-glow)">
+              <circle cx="1030" cy="252" r="122" fill="#ffd175" opacity=".42"/>
+            </g>
+            <g class="sun-float">
+              <circle cx="1030" cy="252" r="89" fill="url(#sun-core)"/>
+              <circle cx="1007" cy="226" r="24" fill="#fff5c9" opacity=".24"/>
+            </g>
+          </g>
+
+          <g class="hero-layer-mid">
+            <path d="M0 580 C150 520 290 548 420 592 C560 640 680 625 810 588 C930 554 1045 560 1160 608 C1290 662 1440 635 1600 570 L1600 900 L0 900Z" fill="#59506a" opacity=".64"/>
+            <path d="M0 640 C200 585 375 618 530 670 C690 724 850 662 1020 620 C1180 580 1350 632 1600 685 L1600 900 L0 900Z" fill="url(#hill-mid)" opacity=".92"/>
+            <path d="M0 714 C160 681 300 697 454 746 C615 798 780 727 950 702 C1120 676 1320 726 1600 759 L1600 900 L0 900Z" fill="url(#hill-near)"/>
+          </g>
+
+          <g class="hero-layer-mid">
+            <g class="tree-sway">
+              <path d="M155 718 C154 638 160 563 180 486" fill="none" stroke="#1a2331" stroke-width="18" stroke-linecap="round"/>
+              <path d="M174 534 C134 506 115 472 104 435" fill="none" stroke="#1a2331" stroke-width="8" stroke-linecap="round"/>
+              <path d="M166 570 C210 538 230 505 239 470" fill="none" stroke="#1a2331" stroke-width="9" stroke-linecap="round"/>
+              <g class="leaf-sway">
+                <ellipse cx="98" cy="423" rx="36" ry="18" fill="#1c2635" transform="rotate(-22 98 423)"/>
+                <ellipse cx="128" cy="449" rx="35" ry="17" fill="#243044" transform="rotate(18 128 449)"/>
+                <ellipse cx="222" cy="458" rx="36" ry="18" fill="#1c2635" transform="rotate(25 222 458)"/>
+                <ellipse cx="243" cy="487" rx="31" ry="16" fill="#263247" transform="rotate(-15 243 487)"/>
+              </g>
+            </g>
+
+            <g class="tree-sway right">
+              <path d="M1438 732 C1432 650 1438 572 1420 497" fill="none" stroke="#162130" stroke-width="19" stroke-linecap="round"/>
+              <path d="M1425 550 C1464 522 1484 485 1496 448" fill="none" stroke="#162130" stroke-width="8" stroke-linecap="round"/>
+              <path d="M1433 587 C1394 551 1372 517 1362 482" fill="none" stroke="#162130" stroke-width="9" stroke-linecap="round"/>
+              <g class="leaf-sway alt">
+                <ellipse cx="1502" cy="436" rx="37" ry="18" fill="#192536" transform="rotate(24 1502 436)"/>
+                <ellipse cx="1468" cy="462" rx="35" ry="17" fill="#263247" transform="rotate(-20 1468 462)"/>
+                <ellipse cx="1355" cy="470" rx="35" ry="17" fill="#192536" transform="rotate(-24 1355 470)"/>
+                <ellipse cx="1379" cy="499" rx="31" ry="15" fill="#263247" transform="rotate(18 1379 499)"/>
+              </g>
+            </g>
+          </g>
+
+          <g class="hero-layer-near">
+            <path d="M0 765 C205 706 378 742 518 788 C656 832 785 788 930 751 C1086 711 1238 744 1600 805 L1600 900 L0 900Z" fill="#101724"/>
+
+            <g fill="#101724" opacity=".9">
+              <path class="grass-blade" d="M43 832 C45 792 42 762 30 735 C58 762 61 795 55 832Z"/>
+              <path class="grass-blade" d="M72 840 C76 798 72 768 58 744 C87 770 91 805 84 840Z"/>
+              <path class="grass-blade" d="M115 842 C117 809 112 780 100 756 C127 781 132 811 126 842Z"/>
+              <path class="grass-blade" d="M1270 842 C1274 801 1270 771 1256 746 C1285 773 1290 807 1282 842Z"/>
+              <path class="grass-blade" d="M1312 842 C1315 803 1311 774 1298 750 C1327 777 1332 808 1325 842Z"/>
+              <path class="grass-blade" d="M1512 845 C1516 798 1511 766 1496 738 C1528 768 1532 806 1525 845Z"/>
+            </g>
+
+            <g fill="#182232" opacity=".9">
+              <circle cx="322" cy="801" r="4"/>
+              <circle cx="349" cy="785" r="3"/>
+              <circle cx="378" cy="807" r="4"/>
+              <circle cx="1205" cy="804" r="3"/>
+              <circle cx="1232" cy="787" r="4"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="chapter-inner opening-grid">
+        <div class="opening-copy reveal">
+          <p class="eyebrow">A PERSONAL LETTER — FOR FAHAD</p>
+          <h1 id="opening-title">One More Chapter</h1>
+          <p class="opening-subtitle">অনেক দিন কথা হয় না, তবু পুরোনো বন্ধুত্বটা মন থেকে মুছে যায়নি।</p>
+          <p class="opening-note">Hey Fahad, তোর জন্য কিছু কথা ছিল।</p>
+          <button class="one-more-chapter-hero-cta" type="button" data-scroll-to="almost-two-years" aria-label="Open My Letter">
+            <svg class="one-more-chapter-hero-cta__wave one-more-chapter-hero-cta__wave--back" viewBox="0 0 2400 800" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="omc-hero-cta-wave-back" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0" stop-color="#fff0b8"/>
+                  <stop offset=".52" stop-color="#f2c76e"/>
+                  <stop offset="1" stop-color="#d08b3d"/>
+                </linearGradient>
+              </defs>
+              <g transform="matrix(1,0,0,1,0,-91.0877685546875)" fill="url(#omc-hero-cta-wave-back)">
+                <path opacity=".05" transform="matrix(1,0,0,1,0,35)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+                <path opacity=".21" transform="matrix(1,0,0,1,0,70)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+                <path opacity=".37" transform="matrix(1,0,0,1,0,105)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+                <path opacity=".53" transform="matrix(1,0,0,1,0,140)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+                <path opacity=".68" transform="matrix(1,0,0,1,0,175)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+                <path opacity=".84" transform="matrix(1,0,0,1,0,210)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+                <path opacity="1" transform="matrix(1,0,0,1,0,245)" d="M 0 305.9828838196134 Q 227.6031525693441 450 600 302.17553022897005 Q 1010.7738828515054 450 1200 343.3024459932802 Q 1379.4406250195766 450 1800 320.38902780838214 Q 2153.573162029817 450 2400 314.38564046970816 L 2400 800 L 0 800 L 0 340.3112176762882 Z"/>
+              </g>
+            </svg>
+            <svg class="one-more-chapter-hero-cta__wave one-more-chapter-hero-cta__wave--front" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0,288L9.2,250.7C18.5,213,37,139,55,133.3C73.8,128,92,192,111,224C129.2,256,148,256,166,256C184.6,256,203,256,222,250.7C240,245,258,235,277,213.3C295.4,192,314,160,332,170.7C350.8,181,369,235,388,229.3C406.2,224,425,160,443,122.7C461.5,85,480,75,498,74.7C516.9,75,535,85,554,101.3C572.3,117,591,139,609,170.7C627.7,203,646,245,665,256C683.1,267,702,245,720,245.3C738.5,245,757,267,775,266.7C793.8,267,812,245,831,234.7C849.2,224,868,224,886,218.7C904.6,213,923,203,942,170.7C960,139,978,85,997,53.3C1015.4,21,1034,11,1052,48C1070.8,85,1089,171,1108,197.3C1126.2,224,1145,192,1163,197.3C1181.5,203,1200,245,1218,224C1236.9,203,1255,117,1274,106.7C1292.3,96,1311,160,1329,170.7C1347.7,181,1366,139,1385,128C1403.1,117,1422,139,1431,149.3L1440,160L1440,320L1430.8,320C1421.5,320,1403,320,1385,320C1366.2,320,1348,320,1329,320C1310.8,320,1292,320,1274,320C1255.4,320,1237,320,1218,320C1200,320,1182,320,1163,320C1144.6,320,1126,320,1108,320C1089.2,320,1071,320,1052,320C1033.8,320,1015,320,997,320C978.5,320,960,320,942,320C923.1,320,905,320,886,320C867.7,320,849,320,831,320C812.3,320,794,320,775,320C756.9,320,738,320,720,320C701.5,320,683,320,665,320C646.2,320,628,320,609,320C590.8,320,572,320,554,320C535.4,320,517,320,498,320C480,320,462,320,443,320C424.6,320,406,320,388,320C369.2,320,351,320,332,320C313.8,320,295,320,277,320C258.5,320,240,320,222,320C203.1,320,185,320,166,320C147.7,320,129,320,111,320C92.3,320,74,320,55,320C36.9,320,18,320,9,320L0,320Z" fill="#bd6c31"/>
+            </svg>
+            <span class="one-more-chapter-hero-cta__text" aria-hidden="true">
+              <span class="one-more-chapter-hero-cta__text-default">Open My Letter</span>
+              <span class="one-more-chapter-hero-cta__text-hover">Open My Letter</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter" id="almost-two-years" aria-labelledby="two-years-title">
+      <div class="chapter-inner chapter-narrow">
+        <div class="reveal">
+          <h2 id="two-years-title">প্রায় দুই বছরের একটা গল্প...</h2>
+          <div class="prose">
+            <p>২০২৫ সালের মার্চ/এপ্রিলের দিকে আমাদের কথাবার্তা শুরু হয়েছিল।</p>
+            <p>শুরুতে আমরা সাধারণ বন্ধু ছিলাম। কিন্তু ধীরে ধীরে সেই বন্ধুত্বটা কতটা <span class="accent">Close</span> হয়ে গেছিলো, সেটা হয়তো আমরা নিজেরাও বুঝিনি।</p>
+            <p>একই ক্লাস, একই বেঞ্চের আশেপাশে সময় কাটানো, আর প্রতিদিনের ছোট ছোট ঘটনা—সব মিলিয়ে স্কুলজীবনের একটা সুন্দর অংশ হয়ে উঠেছিল আমাদের বন্ধুত্ব।</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="chapter" id="backbencher-days" aria-labelledby="backbencher-title">
+      <div class="chapter-inner">
+        <div class="reveal">
+          <h2 id="backbencher-title">Remember Our Backbencher Days?</h2>
+          <div class="prose">
+            <p>Do you Remember our Backbanchers identity ? </p>
+            <p>ক্লাসের শেষের দিকে বসা, নিজেদের মধ্যে হাসাহাসি, Pen Fight, টিফিন টাইমের আড্ডা...</p>
+            <p>কখনো একটু খুনসুটি, কখনো একে অপরকে নিয়ে Roast করা। আর রাতের WhatsApp-এ সেই আজাইরা কথাবার্তা!</p>
+            <p>এমনকি তোর বাসায় দাওয়াতের কথাও মনে আছে। কয়েকবার ইনভাইট করেছিলি, যদিও একবারই যেতে পেরেছিলাম। Those Moment গুলোই আসলে বন্ধুত্বটাকে সুন্দর করেছিল।</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="chapter" id="when-things-changed" aria-labelledby="changed-title">
+      <div class="chapter-inner change-layout">
+        <div class="reveal">
+          <h2 id="changed-title">তারপর হঠাৎ সবকিছু একটু বদলে গেল...</h2>
+          <div class="prose">
+            <p>একটা ছোট বিষয় থেকে আমাদের মধ্যে দূরত্ব তৈরি হতে শুরু করল।</p>
+            <p>সেদিন টাকার একটা বিষয় নিয়ে কথা হয়েছিল। আগে যখন আমার প্রয়োজন ছিল, তখন তোর কাছ থেকে সাহায্য পাইনি। সেদিন সেই পুরোনো ঘটনাটাই তোকে মনে করিয়ে দিয়েছিলাম।</p>
+            <p>আমার উদ্দেশ্য কখনোই টাকা-পয়সা দিয়ে বন্ধুত্ব যাচাই করা ছিল না। আমি শুধু আমার সেই সময়ের অনুভূতিটা বোঝাতে চেয়েছিলাম।</p>
+            <p>কিন্তু হয়তো আমার কথাটা তুই অন্যভাবে বুঝেছিলি। আর তারপর থেকেই আমাদের কথাবার্তা বন্ধ হয়ে গেল।</p>
+          </div>
+        </div>
+
+        <img
+          class="friendship-illustration reveal"
+          src="friendship-falling-apart.png"
+          alt="Two friends with a torn photograph, one walking away"
+          width="1152"
+          height="768"
+          loading="lazy"
+          decoding="async"
+        >
+      </div>
+    </section>
+
+    <section class="chapter" id="what-i-feel" aria-labelledby="feel-title">
+      <div class="chapter-inner chapter-narrow">
+        <div class="quiet-panel reveal">
+          <h2 id="feel-title">একটা কথা তোকে বলতে চাই...</h2>
+          <div class="prose">
+            <p>এই আড়াই-তিন মাসে আমরা একই ক্লাসে থেকেও একে অপরের সঙ্গে কথা বলিনি। পাশাপাশি থাকলেও এড়িয়ে চলেছি।</p>
+            <p>To Be Honest , আমি কখনই চাইনাই ব্যাপারটা এমন হোক। তোরও একই রকম অনুভূতি হয় কি না, সেটা আমি জানি না।</p>
+            <p>কিন্তু আমার প্রায় সবসময়ই ইচ্ছা হয়েছে আবার একসাথে বসি, কথা বলি। আবার আগের মতো একটু মন খুলে ভেটকাই ।</p>
+            <p>আমি জানি না তুই আমাকে কীভাবে দেখিস এখন। But I value our friendship yet .</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter apology" id="apology" aria-labelledby="apology-title">
+      <div class="chapter-inner chapter-narrow">
+        <div class="reveal">
+          <p class="eyebrow">An Honest Apology</p>
+          <h2 id="apology-title">Maybe I Should Have Explained Better</h2>
+          <div class="prose">
+            <p>আমি এখনো মনে করি, সেদিন আমার উদ্দেশ্য ভুল ছিল না। তবে আমার কোনো কথা বা আচরণে যদি তুই কষ্ট পেয়ে থাকিস, তাহলে সত্যিই <span class="accent">Sorry, Fahad.</span></p>
+            <p>হয়তো সেদিন আমরা দুজনেই একে অপরের কথাটা ঠিকভাবে বুঝতে পারিনাই। আমি চাই না একটা ভুল বোঝাবুঝি আমাদের এত সুন্দর একটা বন্ধুত্বের শেষ স্মৃতি হয়ে থাকুক।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter chapter-transition" id="before-goodbye" aria-labelledby="goodbye-title">
+      <div class="chapter-inner chapter-narrow">
+        <div class="omc-pyramid-loader reveal" aria-hidden="true">
+          <div class="omc-pyramid-loader__wrapper">
+            <span class="omc-pyramid-loader__side omc-pyramid-loader__side--1"></span>
+            <span class="omc-pyramid-loader__side omc-pyramid-loader__side--2"></span>
+            <span class="omc-pyramid-loader__side omc-pyramid-loader__side--3"></span>
+            <span class="omc-pyramid-loader__side omc-pyramid-loader__side--4"></span>
+            <span class="omc-pyramid-loader__shadow"></span>
+          </div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Before School Ends</p>
+          <h2 id="goodbye-title">স্কুলজীবনের অধ্যায়টা শেষ হতে চলেছে...</h2>
+          <div class="prose">
+            <p>আর কিছুদিন পরেই আমাদের SSC পরীক্ষা। তারপর হয়তো আমরা দুজন দুই পথে চলে যাব। নতুন কলেজ, নতুন বন্ধু, নতুন পরিবেশ, নতুন ব্যস্ততা...</p>
+            <p>হয়তো আগের মতো প্রতিদিন দেখা হবে না। হয়তো নিয়মিত কথাও হবে না। কিন্তু প্রায় দুই বছরের একটা বন্ধুত্বকে শুধু একটা ভুল বোঝাবুঝির কারণে হারিয়ে ফেলতে চাই না।</p>
+            <p>আমি চাই ভবিষ্যতেও আমরা একে অপরের সঙ্গে <span class="accent">Connected</span> থাকি। বন্ধুত্বটা আবার নতুন করে শুরু করার সুযোগ থাকলে আমি সেটা অবশ্যই চাইব। তবে সিদ্ধান্তটা তোর।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter decision" id="decision" aria-labelledby="decision-title">
+      <div class="chapter-inner">
+        <div class="decision-header reveal">
+          <h2 id="decision-title">One More Chapter?</h2>
+          <p class="decision-subtitle">তাহলে Fahad, তুই কি করতে চাছ ?</p>
+          <p class="decision-support"> আমি শুধু জানতে চাই, তুই আমাদের বন্ধুত্বটাকে আরেকটা chance দিতে চাছ কি না।</p>
+        </div>
+
+        <div class="decision-options" role="group" aria-label="তোর সিদ্ধান্ত বেছে নে">
+          <div class="decision-card-shell decision-card-reveal">
+            <button class="decision-option uiverse-choice-card" type="button" data-choice="reunite">
+              <span class="option-title">Let’s Reunite</span>
+              <span class="option-description">ফাহাদ : Ok, আগামীকাল থেকেই আবার স্কুলে কথা বলা শুরু করব।</span>
+            </button>
+            <a class="decision-select" href="https://wa.me/8801615158383" target="_blank" rel="noopener noreferrer" data-whatsapp-decision="Let's Reunite" aria-label="Confirm Let's Reunite via WhatsApp">Select</a>
+          </div>
+
+          <div class="decision-card-shell decision-card-reveal">
+            <button class="decision-option uiverse-choice-card" type="button" data-choice="time">
+              <span class="option-title">I Need Some Time</span>
+              <span class="option-description">ফাহাদ : আমাকে একটু সময় দে। আমি ভেবে জানাতে চাই।</span>
+            </button>
+            <a class="decision-select" href="https://wa.me/8801615158383" target="_blank" rel="noopener noreferrer" data-whatsapp-decision="I Need Some Time" aria-label="Confirm I Need Some Time via WhatsApp">Select</a>
+          </div>
+
+          <div class="decision-card-shell decision-card-reveal">
+            <button class="decision-option uiverse-choice-card" type="button" data-choice="not-now">
+              <span class="option-title">I Don’t Want To Reunite</span>
+              <span class="option-description">ফাহাদ : আমি আমাদের বন্ধুত্ব আবার শুরু করতে চাই না।</span>
+            </button>
+            <a class="decision-select" href="https://wa.me/8801615158383" target="_blank" rel="noopener noreferrer" data-whatsapp-decision="I Don't Want To Reunite" aria-label="Confirm I Don't Want To Reunite via WhatsApp">Select</a>
+          </div>
+        </div>
+
+        <p class="decision-local-note reveal">এই সিদ্ধান্তটি শুধু এই browser-এর মধ্যে রাখা হবে। Shiam-এর কাছে কোনো automatic message যাবে না।</p>
+
+        <div class="confirmation" id="confirmation" aria-live="polite" tabindex="-1">
+          <h3 id="confirmation-heading"></h3>
+          <p id="confirmation-message"></p>
+          <p class="whatsapp-hint" id="whatsapp-hint" hidden></p>
+          <div class="confirmation-actions">
+            <button class="secondary-button" id="choose-again" type="button">আবার সিদ্ধান্ত নিতে চাই</button>
+            <a class="whatsapp-fallback" id="whatsapp-fallback" href="https://wa.me/8801615158383" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp again</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__content">Made with ❤️ BY Shiam · For Fahad ·</div>
+    <div class="footer__waves" aria-hidden="true">
+      <svg class="footer__wave footer__wave--back" viewBox="0 0 2400 220" preserveAspectRatio="none">
+        <g fill="#152f54">
+          <path d="M0 96 C120 38 240 38 360 96 S600 154 720 96 S960 38 1080 96 S1200 154 1200 96 L1200 220 L0 220Z"/>
+          <path transform="translate(1200 0)" d="M0 96 C120 38 240 38 360 96 S600 154 720 96 S960 38 1080 96 S1200 154 1200 96 L1200 220 L0 220Z"/>
+        </g>
+      </svg>
+      <svg class="footer__wave footer__wave--middle" viewBox="0 0 2400 220" preserveAspectRatio="none">
+        <g fill="#174678">
+          <path d="M0 108 C100 50 200 50 300 108 S500 166 600 108 S800 50 900 108 S1100 166 1200 108 L1200 220 L0 220Z"/>
+          <path transform="translate(1200 0)" d="M0 108 C100 50 200 50 300 108 S500 166 600 108 S800 50 900 108 S1100 166 1200 108 L1200 220 L0 220Z"/>
+        </g>
+      </svg>
+      <svg class="footer__wave footer__wave--front" viewBox="0 0 2400 220" preserveAspectRatio="none">
+        <g fill="#0d5fa8">
+          <path d="M0 120 C100 68 200 68 300 120 S500 172 600 120 S800 68 900 120 S1100 172 1200 120 L1200 220 L0 220Z"/>
+          <path transform="translate(1200 0)" d="M0 120 C100 68 200 68 300 120 S500 172 600 120 S800 68 900 120 S1100 172 1200 120 L1200 220 L0 220Z"/>
+        </g>
+      </svg>
+    </div>
+  </footer>
+
+  <aside class="omc-invite is-hidden" id="omc-invite" aria-label="Invitation" aria-hidden="true">
+    <div class="omc-invite__popover" id="omc-invite-popover" role="dialog" aria-label="Invitation message" aria-hidden="true">
+      <button class="omc-invite__close" id="omc-invite-close" type="button" aria-label="Close invitation message">×</button>
+      <p class="omc-invite__message" lang="bn">
+        আমার মনে হয় না, কাউকে আবার বন্ধু করে পাওয়ার জন্য কেউ কখনো এতটা ভেবে, এতটা যত্ন নিয়ে এভাবে এগিয়ে এসেছে। তবুও কোনো চাপ নেই—শুধু মনে হলো, আমাদের গল্পটা আরেকবার সুন্দরভাবে শুরু করার একটা সুযোগ থাকা উচিত।
+      </p>
+    </div>
+    <button class="omc-invite__trigger" id="omc-invite-trigger" type="button" aria-label="Open invitation message" aria-controls="omc-invite-popover" aria-expanded="false">
+      <svg viewBox="0 0 24 18" aria-hidden="true">
+        <rect x="1" y="1" width="22" height="16" rx="2"></rect>
+        <path d="M2.5 3.5 12 11 21.5 3.5"></path>
+      </svg>
+    </button>
+  </aside>
+
+  <script>
+    (() => {
+      "use strict";
+
+      const loader = document.getElementById("loader");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      const hideLoader = () => {
+        window.setTimeout(() => loader.classList.add("is-hidden"), reducedMotion ? 0 : 260);
+      };
+
+      if (document.readyState === "complete") {
+        hideLoader();
+      } else {
+        window.addEventListener("load", hideLoader, { once: true });
+      }
+
+      document.querySelectorAll("[data-scroll-to]").forEach((button) => {
+        button.addEventListener("click", () => {
+          const target = document.getElementById(button.dataset.scrollTo);
+          if (target) {
+            target.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+          }
+        });
+      });
+
+      const heroTitle = document.getElementById("opening-title");
+      if (heroTitle) {
+        const titleText = heroTitle.textContent.trim();
+        heroTitle.setAttribute("aria-label", titleText);
+        heroTitle.textContent = "";
+        let letterIndex = 0;
+
+        titleText.split(" ").forEach((word) => {
+          const wordElement = document.createElement("span");
+          wordElement.className = "title-word";
+          wordElement.setAttribute("aria-hidden", "true");
+
+          Array.from(word).forEach((letter) => {
+            const letterElement = document.createElement("span");
+            letterElement.className = "hero-letter";
+            letterElement.textContent = letter;
+            letterElement.style.setProperty("--letter-index", letterIndex);
+            wordElement.appendChild(letterElement);
+            letterIndex += 1;
+          });
+
+          heroTitle.appendChild(wordElement);
+        });
+      }
+
+      const opening = document.getElementById("opening");
+      const sunsetWorld = document.getElementById("sunset-world");
+      if (
+        opening &&
+        sunsetWorld &&
+        !reducedMotion &&
+        window.matchMedia("(pointer: fine)").matches
+      ) {
+        opening.addEventListener("pointermove", (event) => {
+          const rect = opening.getBoundingClientRect();
+          const x = (event.clientX - rect.left) / rect.width - .5;
+          const y = (event.clientY - rect.top) / rect.height - .5;
+
+          opening.style.setProperty("--px-far", `${(x * -3).toFixed(2)}px`);
+          opening.style.setProperty("--py-far", `${(y * -2).toFixed(2)}px`);
+          opening.style.setProperty("--px-mid", `${(x * -6).toFixed(2)}px`);
+          opening.style.setProperty("--py-mid", `${(y * -4).toFixed(2)}px`);
+          opening.style.setProperty("--px-near", `${(x * -10).toFixed(2)}px`);
+          opening.style.setProperty("--py-near", `${(y * -7).toFixed(2)}px`);
+        });
+
+        opening.addEventListener("pointerleave", () => {
+          ["--px-far", "--py-far", "--px-mid", "--py-mid", "--px-near", "--py-near"].forEach((property) => {
+            opening.style.setProperty(property, "0px");
+          });
+        });
+      }
+
+      const invitation = document.getElementById("omc-invite");
+      const invitationTrigger = document.getElementById("omc-invite-trigger");
+      const invitationPopover = document.getElementById("omc-invite-popover");
+      const invitationClose = document.getElementById("omc-invite-close");
+
+      if (invitation && invitationTrigger && invitationPopover && invitationClose) {
+        const invitationAbort = new AbortController();
+        const invitationSignal = invitationAbort.signal;
+        let heroObserver;
+        let lastPointerType = "mouse";
+
+        const setInvitationOpen = (open) => {
+          invitation.classList.toggle("is-open", open);
+          invitationTrigger.setAttribute("aria-expanded", String(open));
+          invitationPopover.setAttribute("aria-hidden", String(!open));
+        };
+
+        const updateInvitationVisibility = (heroIsVisible) => {
+          invitation.classList.toggle("is-hidden", heroIsVisible);
+          invitation.setAttribute("aria-hidden", String(heroIsVisible));
+          invitationTrigger.tabIndex = heroIsVisible ? -1 : 0;
+          if (heroIsVisible) {
+            setInvitationOpen(false);
+          }
+        };
+
+        if ("IntersectionObserver" in window) {
+          heroObserver = new IntersectionObserver((entries) => {
+            updateInvitationVisibility(entries[0].isIntersecting);
+          }, { threshold: 0.01 });
+          heroObserver.observe(opening);
+        } else {
+          const updateFromViewport = () => {
+            const rect = opening.getBoundingClientRect();
+            updateInvitationVisibility(rect.bottom > 0 && rect.top < window.innerHeight);
+          };
+          window.addEventListener("scroll", updateFromViewport, {
+            passive: true,
+            signal: invitationSignal
+          });
+          window.addEventListener("resize", updateFromViewport, {
+            signal: invitationSignal
+          });
+          updateFromViewport();
+        }
+
+        invitation.addEventListener("pointerenter", (event) => {
+          lastPointerType = event.pointerType || "mouse";
+          if (event.pointerType === "mouse") {
+            invitation.classList.remove("is-dismissed");
+            setInvitationOpen(true);
+          }
+        }, { signal: invitationSignal });
+
+        invitation.addEventListener("pointerleave", (event) => {
+          if (
+            event.pointerType === "mouse" &&
+            !invitation.contains(document.activeElement)
+          ) {
+            setInvitationOpen(false);
+          }
+        }, { signal: invitationSignal });
+
+        invitation.addEventListener("focusin", () => {
+          if (!invitation.classList.contains("is-dismissed")) {
+            setInvitationOpen(true);
+          }
+        }, { signal: invitationSignal });
+
+        invitation.addEventListener("focusout", (event) => {
+          if (!invitation.contains(event.relatedTarget)) {
+            setInvitationOpen(false);
+          }
+        }, { signal: invitationSignal });
+
+        invitationTrigger.addEventListener("pointerdown", (event) => {
+          lastPointerType = event.pointerType || "mouse";
+        }, { signal: invitationSignal });
+
+        invitationTrigger.addEventListener("click", (event) => {
+          invitation.classList.remove("is-dismissed");
+          setInvitationOpen(!invitation.classList.contains("is-open"));
+        }, { signal: invitationSignal });
+
+        invitationClose.addEventListener("click", () => {
+          setInvitationOpen(false);
+          invitation.classList.add("is-dismissed");
+          invitationTrigger.focus();
+          setInvitationOpen(false);
+        }, { signal: invitationSignal });
+
+        document.addEventListener("pointerdown", (event) => {
+          if (!invitation.contains(event.target)) {
+            setInvitationOpen(false);
+            invitation.classList.remove("is-dismissed");
+          }
+        }, { signal: invitationSignal });
+
+        document.addEventListener("keydown", (event) => {
+          if (event.key === "Tab") {
+            invitation.classList.remove("is-dismissed");
+          }
+          if (event.key === "Escape" && invitation.classList.contains("is-open")) {
+            setInvitationOpen(false);
+            invitation.classList.add("is-dismissed");
+            invitationTrigger.focus();
+            setInvitationOpen(false);
+          }
+        }, { signal: invitationSignal });
+
+        window.addEventListener("pagehide", () => {
+          if (heroObserver) {
+            heroObserver.disconnect();
+          }
+          invitationAbort.abort();
+        }, { once: true });
+      }
+
+      const decisionCardItems = document.querySelectorAll(".decision-card-reveal");
+      decisionCardItems.forEach((item, index) => {
+        item.style.setProperty("--card-delay", `${index * 110}ms`);
+      });
+
+      const revealItems = document.querySelectorAll(".reveal, .decision-card-reveal");
+      if ("IntersectionObserver" in window && !reducedMotion) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
+
+        revealItems.forEach((item) => revealObserver.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      }
+
+      const confirmation = document.getElementById("confirmation");
+      const confirmationHeading = document.getElementById("confirmation-heading");
+      const confirmationMessage = document.getElementById("confirmation-message");
+      const decisionButtons = document.querySelectorAll(".decision-option");
+      const chooseAgain = document.getElementById("choose-again");
+      const selectButtons = document.querySelectorAll(".decision-select");
+      const whatsappHint = document.getElementById("whatsapp-hint");
+      const whatsappFallback = document.getElementById("whatsapp-fallback");
+      const storageKey = "one-more-chapter-choice";
+      const whatsappRecipient = "8801615158383";
+
+      const outcomes = {
+        reunite: {
+          heading: "Tnx a lot Bro, For choosing to Reunite",
+          message: "তাহলে আগামীকাল স্কুলে দেখা হচ্ছে! হয়তো একটা সাধারণ Hello দিয়েই আবার শুরু হতে পারে , but YOu need to aproach first. bcsz you know , আমার সরম লাগে 🫣"
+        },
+        time: {
+          heading: "Take Your Time",
+          message: "কোনো সমস্যা নেই, Fahad. তুই সময় নিতে পারছ। আমি তোর সিদ্ধান্তকে 🫡 মারি ।"
+        },
+        "not-now": {
+          heading: "Thank You For Being Honest",
+          message: "তোর সিদ্ধান্তকে আমি 🫡 মারি। আমাদের একসঙ্গে কাটানো সুন্দর সময়গুলোর জন্য TNX। ভালো থাকিস bajan , Mr. Fahad."
+        }
+      };
+
+      const showOutcome = (choice, shouldFocus = true) => {
+        const outcome = outcomes[choice];
+        if (!outcome) return;
+
+        decisionButtons.forEach((button) => {
+          const selected = button.dataset.choice === choice;
+          button.classList.toggle("is-selected", selected);
+          button.setAttribute("aria-pressed", String(selected));
+        });
+
+        confirmationHeading.textContent = outcome.heading;
+        confirmationMessage.textContent = outcome.message;
+        confirmation.classList.add("is-visible");
+
+        try {
+          window.localStorage.setItem(storageKey, choice);
+        } catch (error) {
+          console.warn("Could not save the local decision.", error);
+        }
+
+        if (shouldFocus) {
+          confirmation.focus({ preventScroll: true });
+          confirmation.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "center" });
+        }
+      };
+
+      const buildWhatsAppUrl = (decision) => {
+        const now = new Date();
+        const date = new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Asia/Dhaka",
+          day: "numeric",
+          month: "long",
+          year: "numeric"
+        }).format(now);
+        const time = new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Asia/Dhaka",
+          hour: "numeric",
+          minute: "2-digit",
+          second: "2-digit",
+          hour12: true
+        }).format(now);
+        const message = [
+          "Hey! I visited the One More Chapter website.",
+          "",
+          `My decision: ${decision}`,
+          "",
+          `Date: ${date}`,
+          `Time: ${time} (Bangladesh Time)`,
+          "",
+          "This is my confirmed choice."
+        ].join("\n");
+        const url = new URL("https://wa.me/");
+        url.pathname = whatsappRecipient;
+        url.search = `?text=${encodeURIComponent(message)}`;
+        return url.toString();
+      };
+
+      decisionButtons.forEach((button) => {
+        button.setAttribute("aria-pressed", "false");
+        button.addEventListener("click", () => showOutcome(button.dataset.choice));
+      });
+
+      selectButtons.forEach((link) => {
+        const setWhatsAppHref = () => {
+          link.href = buildWhatsAppUrl(link.dataset.whatsappDecision);
+        };
+
+        setWhatsAppHref();
+
+        link.addEventListener("click", (event) => {
+          if (link.getAttribute("aria-disabled") === "true") {
+            event.preventDefault();
+            return;
+          }
+
+          const decision = link.dataset.whatsappDecision;
+          const url = buildWhatsAppUrl(decision);
+          link.href = url;
+          link.setAttribute("aria-disabled", "true");
+          link.setAttribute("aria-busy", "true");
+          link.textContent = "Opening...";
+
+          showOutcome(
+            link.closest(".decision-card-shell").querySelector(".decision-option").dataset.choice,
+            false
+          );
+
+          whatsappHint.hidden = false;
+          whatsappHint.textContent =
+            "WhatsApp is opening with your prepared message. Review it and press Send. If it did not open, use the link below.";
+          whatsappFallback.hidden = false;
+          whatsappFallback.href = url;
+
+          window.setTimeout(() => {
+            link.removeAttribute("aria-disabled");
+            link.removeAttribute("aria-busy");
+            link.textContent = "Select";
+          }, 1200);
+        });
+      });
+
+      chooseAgain.addEventListener("click", () => {
+        decisionButtons.forEach((button) => {
+          button.classList.remove("is-selected");
+          button.setAttribute("aria-pressed", "false");
+        });
+        confirmation.classList.remove("is-visible");
+        whatsappHint.hidden = true;
+        whatsappHint.textContent = "";
+        whatsappFallback.hidden = true;
+        whatsappFallback.href = "https://wa.me/8801615158383";
+        try {
+          window.localStorage.removeItem(storageKey);
+        } catch (error) {
+          console.warn("Could not clear the local decision.", error);
+        }
+        decisionButtons[0].focus();
+      });
+
+      try {
+        const savedChoice = window.localStorage.getItem(storageKey);
+        if (outcomes[savedChoice]) {
+          showOutcome(savedChoice, false);
+        }
+      } catch (error) {
+        console.warn("Could not restore the local decision.", error);
+      }
+
+    })();
+  </script>
+</body>
+</html>
